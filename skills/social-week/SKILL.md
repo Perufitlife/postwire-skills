@@ -246,5 +246,4 @@ Every error has `code`, `what` and `fix`: read them, do not retry blindly. All c
 - Plan limits are facts to state once, not obstacles to route around.
 
 Docs: https://postwire.io/docs/automation/ (bulk) · https://postwire.io/docs/scheduling/ ·
-https://postwire.io/docs/analytics/ · https://postwire.io/docs/x/ · Latest version of this file:
-https://postwire.io/skills/social-week/SKILL.md
+https://postwire.io/docs/analytics/ · https://postwire.io/docs/x/

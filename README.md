@@ -24,13 +24,12 @@ On older Claude Code: `/plugin marketplace add Perufitlife/postwire-skills`, the
 
 Other agents: each skill is one folder under `skills/` with a `SKILL.md`. Copy the folder into your agent's skills directory, or follow the steps at https://postwire.io/skills/social-week/.
 
-Or tell your agent: `set up https://postwire.io/SKILL.md`.
-
 More: https://postwire.io/skills/social-week/
 
 ## What this plugin runs and sends
 
 - **MCP server:** one remote server, `https://postwire.io/api/mcp` (Streamable HTTP). You sign in to PostWire with OAuth in your browser the first time a tool is used; no key is stored in the plugin.
-- **Data sent:** only what you ask the agent to publish or schedule (post text, media links, times, chosen networks) goes to postwire.io, which publishes it to the social accounts you connected there. Nothing else on your machine is read or sent.
-- **No hooks, no scripts, no local servers.** The skills are Markdown instructions. Their optional REST examples use a PostWire API key only if you create one in the dashboard and set it yourself.
+- **Another AI model writes some answers:** PostWire's own drafts (the `generate_posts`, `plan_week` and `replicate_top_post` tools and the `/api/generate` and `/api/week` REST routes) are written by Claude models operated by Anthropic, which PostWire calls from its own servers through Anthropic's API. That is a separate call from the assistant you are talking to: the topic or brief you give is sent to PostWire and, from there, to Anthropic. Text your own assistant writes is published as it is.
+- **Data sent:** only what you ask the agent to publish or schedule (post text, media links, times, chosen networks) goes to postwire.io, which publishes it to the social accounts you connected there. The `edit-video` skill reads the recording you point it to and works on it on your computer; the finished file is uploaded only if you ask to post it.
+- **No hooks, no scripts, no local servers, nothing downloaded by the plugin.** The skills are Markdown instructions. `edit-video` drives pwedit, a separate open-source program that you install yourself if you want it. Their optional REST examples use a PostWire API key only if you create one in the dashboard and set it yourself.
 - Privacy policy: https://postwire.io/privacy.html · Terms: https://postwire.io/terms.html · Support: support@postwire.io

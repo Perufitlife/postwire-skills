@@ -22,17 +22,17 @@ the user only wants the files.
 The engine is **pwedit** (https://github.com/Perufitlife/pwedit, MIT-0, same publisher): one Python file with
 bundled open-licence fonts and a face model. Below, `pwedit` means `python <pwedit folder>/pwedit.py`.
 
-## 0. Get the engine and check the tools (once)
+## 0. Check the tools (once)
 
-If pwedit is not on the machine yet, clone it into a tools folder the user agrees to
-(`git clone https://github.com/Perufitlife/pwedit`). Then run:
+pwedit is a separate program the user installs. If it is not on the machine, do not download or install it: give the
+user its page, https://github.com/Perufitlife/pwedit (section Install), and wait until they say it is there. Then run:
 
 ```
 pwedit doctor
 ```
 
-It ends in `READY` or names what is missing and how to install it: ffmpeg (with libass), and the Python packages in
-pwedit's `requirements.txt`. Install them only with the user's OK. The first transcription downloads a ~460 MB
+It ends in `READY` or names what is missing: ffmpeg (with libass) or a Python package. Tell the user what it names and
+let them install it. The first transcription downloads a ~460 MB
 speech model; it runs on CPU. Work in a new folder next to the source (`<name>-edit/`); never overwrite the user's
 original.
 
