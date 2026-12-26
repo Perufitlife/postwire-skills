@@ -122,7 +122,7 @@ curl -X POST https://postwire.io/api/schedule \
   -d '{
     "run_at": "2026-09-01T09:00:00Z",
     "platforms": ["linkedin", "instagram"],
-    "photo_url": "https://example.com/image.jpg",
+    "photo_url": "PUBLIC_URL_OF_YOUR_PHOTO",
     "label": "Launch announcement"
   }'
 ```

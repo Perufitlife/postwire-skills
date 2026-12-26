@@ -117,7 +117,7 @@ own `keep` (several clips: give each clip's EDIT file its `keep`, or render each
 **brand.json** (one per brand, reused on every video):
 
 ```json
-{ "accent": "#7C3AED", "accent2": "#FFE14D", "caption_preset": "box", "logo": "logo.png",
+{ "accent": "#7C3AED", "accent2": "#FFE14D", "caption_preset": "box", "logo": "PATH_TO_YOUR_LOGO",
   "logo_pos": "top-right", "logo_width": 0.14, "hook_bg": "#FFFFFF", "hook_fg": "#111111" }
 ```
 
@@ -161,15 +161,15 @@ pwedit render EDIT.json
 
 `--preview` is half size and fast. The audio master is made once (cuts with 12 ms fades so there are no clicks, low
 rumble removed, gentle compression, music ducked under the voice, two-pass loudness to -14 LUFS, true peak -1 dB) and
-every platform is rendered from it. Output in `out/`: `<name>_<platform>.mp4` and `<name>_<platform>_sheet.png` for
+every platform is rendered from it. Output in `out/`: `<name>_<platform>.mp4` and a contact sheet image `<name>_<platform>_sheet` for
 each. `PWEDIT_KEEP=1` keeps the temporary folder when debugging.
 
 ## 6. Look before you hand it over
 
-Open **every** `*_sheet.png`: six frames across the video with the app's own buttons and text shaded red. Check the
+Open **every** `*_sheet` image: six frames across the video with the app's own buttons and text shaded red. Check the
 face is in frame, captions are spelled right and outside the red, the hook is readable, and B-roll lands on the words
 it illustrates. Fix EDIT.json and render again before showing the user. A shot with no face (screen, slides) is
-centred on purpose; use `"reframe": "blur"` when the whole width matters. `pwedit sheet VIDEO.mp4 OUT.png --zones
+centred on purpose; use `"reframe": "blur"` when the whole width matters. `pwedit sheet VIDEO.mp4 OUTPUT_IMAGE --zones
 tiktok` makes a sheet for any video.
 
 Hand over the files with: length before and after, what was removed (pauses, fillers, retakes), the hook used. If the

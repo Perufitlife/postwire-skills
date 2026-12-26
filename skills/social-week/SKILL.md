@@ -210,7 +210,7 @@ posts that were not approved.
       "networks": {
         "linkedin": { "text": "…", "first_comment": "…" },
         "x": { "text": "…", "thread": ["…"], "reply": "…" },
-        "instagram": { "text": "…", "media": ["https://…/1.jpg"], "media_prompt": "…" },
+        "instagram": { "text": "…", "media": ["PUBLIC_URL_OF_YOUR_PHOTO"], "media_prompt": "…" },
         "tiktok": { "text": "…", "video_url": "https://…", "privacy": "public", "video_script": "…" },
         "youtube": { "title": "…", "text": "…", "video_url": "https://…" } },
       "result": null } ] }
